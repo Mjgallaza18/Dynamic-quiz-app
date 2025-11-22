@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="center">Dynamic Quiz App</h1>
+
+        <!-- Start Screen -->
+        <div id="startScreen">
+            <button id="startBtn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Section -->
+        <form id="quizSection" style="display:none;"></form>
+
+        <button id="submitBtn" style="display:none;">Submit Quiz</button>
+
+        <!-- Result -->
+        <div id="resultSection" style="display:none;">
+            <h2>Your Score:</h2>
+            <p id="scoreDisplay"></p>
+            <button id="retryBtn">Try Again</button>
+        </div>
+
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

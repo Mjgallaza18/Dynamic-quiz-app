@@ -1,0 +1,93 @@
+body {
+    background: #1e1e1e;
+    font-family: Consolas, monospace;
+    color: #eeeeee;
+}
+
+.container {
+    width: 70%;
+    margin: 40px auto;
+    padding: 30px;
+    background: #2a2a2a;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0,255,255,0.1);
+}
+
+.center {
+    text-align: center;
+}
+
+.question {
+    margin-bottom: 25px;
+}
+
+input[type="text"] {
+    width: 70%;
+    padding: 12px;
+    background: #111;
+    border: 2px solid #444;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.correct {
+    border-color: #00ff99 !important;
+    box-shadow: 0 0 6px #00ff99;
+}
+
+.incorrect {
+    border-color: #ff0066 !important;
+    box-shadow: 0 0 6px #ff0066;
+}
+
+.error {
+    font-size: 14px;
+    color: #ff0066;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #00eeff;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00aaff;
+    box-shadow: 0 0 10px #00eeff;
+}
+
+/* RESULT LAYOUT FIX – CARD STYLE */
+#answersBox {
+    margin-top: 20px;
+}
+
+#answersBox p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 15px 0;
+    padding: 10px;
+    background: #222;
+    border-radius: 8px;
+    border-left: 5px solid #00ddff; /* default blue accent line */
+}
+
+/* Wrong answers */
+#answersBox p.wrong {
+    border-left-color: #ff3366;
+}
+
+/* Correct answers */
+#answersBox p.correct {
+    border-left-color: #00ff99;
+}
+
+/* Make answer texts uniform even if small */
+#answersBox span,
+#answersBox strong {
+    display: inline-block;
+    min-width: 120px;
+}
